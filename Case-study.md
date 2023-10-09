@@ -6,6 +6,9 @@ https://lib.accelebrate.com/202310_DBC/setup/breakout/01-XbhYue/Breakout01-Pre_B
 
 ## Breakout Session #2 Pre-session downloads
 
+https://lib.accelebrate.com/202310_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre.zip
+https://lib.accelebrate.com/202310_DBC/setup/breakout/02-mpF4RF/Breakout02-Pre_Batchfile.bat
+
 Code:  ALTER AUTHORIZATION ON DATABASE::BankCaseStudy TO sa;
 
 ## Breakout Session #3 Pre-session downloads
